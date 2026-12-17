@@ -1,0 +1,7 @@
+server
+worker
+client
+jobs.log
+out/
+*.o
+Term Project*.pdf
